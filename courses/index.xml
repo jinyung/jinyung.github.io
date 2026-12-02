@@ -179,9 +179,7 @@ confident with coding and familiar with the general workflow of model training.&
 &lt;p&gt;The second part focuses on the basics of deep learning and implementation
 using 
 &lt;a href=&#34;https://www.tensorflow.org/guide/keras&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;Keras/TensorFlow&lt;/code&gt;&lt;/a&gt;.
-More time is spent on conceptual understanding in this part, i.e.,
-heavy use of blackboard explanations, to help students become confident in explaining
-how each type of neural network model works.&lt;/p&gt;
+More time is spent on conceptual understanding, with extensive use of blackboard explanations, including explicitly drawing out neural networks. By examining the neurons and connections, students learn to identify the learnable parameters, appreciate the flexibility of neural network design, and understand how differences in layer design affect the types of features learned and, consequently, why different neural networks are suited to different types of problems. Given the rapid development of deep learning, building a solid understanding of these fundamentals helps students develop the intuition needed to understand new models and continue learning beyond this course.&lt;/p&gt;
 &lt;p&gt;We will use examples in marine sciences throughout the course.&lt;/p&gt;
 &lt;h2 id=&#34;prerequisite&#34;&gt;Prerequisite&lt;/h2&gt;
 &lt;p&gt;We will use &lt;code&gt;Python&lt;/code&gt; for implementation (using 
