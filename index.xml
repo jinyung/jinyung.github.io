@@ -70,12 +70,11 @@ software. Students will learn:&lt;/p&gt;
 &lt;li&gt;How can we find the solution with the best score using the least computation?&lt;/li&gt;
 &lt;li&gt;When the number of possibilities is too large, how can we find an approximate best solution?&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;Specifically, I will focus on the concepts (or their simplifications)
-of &lt;strong&gt;Dynamic Programming (DP)&lt;/strong&gt;, &lt;strong&gt;Maximum Likelihood Estimation (MLE)&lt;/strong&gt;,
-and &lt;strong&gt;Expectation Maximization (EM)&lt;/strong&gt;, etc. I will spend a significant amount of time on DP, building from the basic concepts of recursion and graph representation.&lt;/p&gt;
-&lt;p&gt;In the last part of the course, I will briefly introduce students to the concept of deep learning (DL),
-as it has become increasingly important in bioinformatics. The goal here is to connect the
-optimization methods students learned in the previous part to how DL models works with &lt;strong&gt;gradient descent&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Specifically, I will focus on the concepts of &lt;strong&gt;Dynamic Programming (DP)&lt;/strong&gt;, &lt;strong&gt;Maximum Likelihood Estimation (MLE)&lt;/strong&gt;,
+and &lt;strong&gt;Expectation Maximization (EM)&lt;/strong&gt;. I will spend a significant amount of time on DP, building from the basic concepts of recursion.
+Whenever possible, I introduce algorithmic concepts through small puzzles from 
+&lt;a href=&#34;https://leetcode.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;LeetCode&lt;/a&gt; before moving on to real-world bioinformatics problems. The idea is to make learning algorithms both fun and relevant.&lt;/p&gt;
+&lt;p&gt;In the last part of the course, I will briefly introduce students to the concept of deep learning (DL), as it has become increasingly important in bioinformatics. Building on the discrete optimization methods introduced through phylogenetic tree reconstruction, we will extend our discussion to continuous optimization and explore how DL models learn through &lt;strong&gt;gradient descent&lt;/strong&gt;.&lt;/p&gt;
 &lt;h2 id=&#34;prerequisite&#34;&gt;Prerequisite&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Biological knowledge&lt;/strong&gt;: Students only need to know that DNA is the genetic material of living organisms and that it consists of four letters: A, G, T, and C. That is all.&lt;/li&gt;
@@ -83,7 +82,22 @@ optimization methods students learned in the previous part to how DL models work
 &lt;/ul&gt;
 &lt;h2 id=&#34;syllabus&#34;&gt;Syllabus&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;to be updated&lt;/li&gt;
+&lt;li&gt;Course introduction/ biology crash course for bioinformaticians&lt;/li&gt;
+&lt;li&gt;Working in Linux and command line interface&lt;/li&gt;
+&lt;li&gt;Creating reproducible environment and script&lt;/li&gt;
+&lt;li&gt;Building analysis pipeline I&lt;/li&gt;
+&lt;li&gt;Building analysis pipeline II&lt;/li&gt;
+&lt;li&gt;Building analysis pipeline III and Part I summary&lt;/li&gt;
+&lt;li&gt;Midterm exam (build a pipeline with shell script)&lt;/li&gt;
+&lt;li&gt;Introduction to algorithms / Sequence alignment I: recursion and 1D dynamic programming&lt;/li&gt;
+&lt;li&gt;Sequence alignment II: 2D dynamic programming&lt;/li&gt;
+&lt;li&gt;Sequence alignment III: Global and local sequence alignment and DP summary&lt;/li&gt;
+&lt;li&gt;Maximum Likelihood Estimation and Expectation Maximization I: Motif discovery&lt;/li&gt;
+&lt;li&gt;Expectation Maximization II: Clustering&lt;/li&gt;
+&lt;li&gt;Phylogeny: from clustering to maximum parsimony&lt;/li&gt;
+&lt;li&gt;Optimization: from tree search to gradient descent&lt;/li&gt;
+&lt;li&gt;Summary on bioinformatics algorithms&lt;/li&gt;
+&lt;li&gt;Final exam&lt;/li&gt;
 &lt;/ul&gt;
 </description>
     </item>
